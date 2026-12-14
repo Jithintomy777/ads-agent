@@ -1,0 +1,7 @@
+# Read-only: only the tools that fetch data. Tools that change the account are off.
+namespaces:
+  customers: true
+  search: true
+  metadata: true
+  labels: false
+  assets: false
